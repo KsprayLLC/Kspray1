@@ -1,3 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
+```
+5. Click **"Commit changes"**
+
+Your repo should then look like this:
+```
+your-repo/
+├── index.html
+└── vercel.json 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
